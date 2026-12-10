@@ -1,11 +1,7 @@
 node_modules/
+client/node_modules/
+client/dist/
+profiles/
 .env
 .DS_Store
-*.log
-*session*
-*profile*
-*cookies*
-user-data/
-browser-data/
-auth/
-dist/
+debug-*.png
